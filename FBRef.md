@@ -1,22 +1,22 @@
 Match data and seasonal squad data can be scraped from FBRef for the EPL, La Liga, Bundesliga, Serie A, and Ligue 1.
 
 * Match data
-    * [scrape_match](#scrape_matchlink-league)
-    * [scrape_matches](#scrape_matchesyear-league-save)
+    * [Individual match](#scrape_matchlink-league)
+    * [Season of matches](#scrape_matchesyear-league-save)
 * Seasonal squad data
-    * [scrape_league_table](#scrape_league_tableyear-league-normalize)
-    * [scrape_standard](#scrape_standardyear-league-normalize)
-    * [scrape_gk](#scrape_gkyear-league-normalize)
-    * [scrape_adv_gk](#scrape_adv_gkyear-league-normalize)
-    * [scrape_shooting](#scrape_shootingyear-league-normalize)
-    * [scrape_passing](#scrape_passingyear-league-normalize)
-    * [scrape_passing_types](#scrape_passing_typesyear-league-normalize)
-    * [scrape_goal_shot_creation](#scrape_goal_shot_creationyear-league-normalize)
-    * [scrape_defensive](#scrape_defensiveyear-league-normalize)
-    * [scrape_possession](#scrape_possessionyear-league-normalize)
-    * [scrape_playing_time](#scrape_playing_timeyear-league-normalize)
-    * [scrape_misc](#scrape_miscyear-league-normalize)
-    * [scrape_season](#scrape_seasonyear-league-normalize)
+    * [League table](#scrape_league_tableyear-league-normalize)
+    * [Standard](#scrape_standardyear-league-normalize)
+    * [GK](#scrape_gkyear-league-normalize)
+    * [Advanced GK](#scrape_adv_gkyear-league-normalize)
+    * [Shooting](#scrape_shootingyear-league-normalize)
+    * [Passing](#scrape_passingyear-league-normalize)
+    * [Passing types](#scrape_passing_typesyear-league-normalize)
+    * [Goal and shot creation](#scrape_goal_shot_creationyear-league-normalize)
+    * [Defensive](#scrape_defensiveyear-league-normalize)
+    * [Possession](#scrape_possessionyear-league-normalize)
+    * [Playing time](#scrape_playing_timeyear-league-normalize)
+    * [Misc](#scrape_miscyear-league-normalize)
+    * [All tables above](#scrape_seasonyear-league-normalize)
 
 # Import
 ```
