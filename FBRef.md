@@ -1,5 +1,8 @@
 Match data and seasonal squad data can be scraped from FBRef for the EPL, La Liga, Bundesliga, Serie A, and Ligue 1.
 
+* Match data
+    * [scrape_match](#scrape_match(link, league))
+
 # Import
 ```
 import ScraperFC as sfc
