@@ -53,7 +53,7 @@ scraper.close() # closes Selenium webdriver
 * Outputs
 	* 2 Pandas DataFrames, one containing stats for the squads (e.g. goals for), the other with stats versus the squads (e.g. goals against)
 
-# crape_shooting(year, league, normalize)
+# scrape_shooting(year, league, normalize)
 * Inputs
 	* ```year```: The calendar year the season ended in. E.g. for the 2019/2020 season, enter 2020 (type int, not string).
 	* ```league```: The source league of the data. The only supported leagues are the "EPL", "La Liga", "Bundesliga", "Serie A", "Ligue 1".
