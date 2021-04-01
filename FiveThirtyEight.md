@@ -1,3 +1,5 @@
+The FiveThirtyEight module scrapes match data provided by FiveThirtyEight. Currently, only the EPL is supported.
+
 # Import
 ```
 import ScraperFC as sfc
