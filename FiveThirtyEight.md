@@ -7,3 +7,7 @@ scraper = sfc.FiveThirtyEight()
 # scrape data
 scraper.close() # close Selenium webdriver
 ```
+
+* scrape_matches(year)
+* Inputs
+    * ```year```: The 
