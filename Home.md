@@ -13,7 +13,6 @@ Data can be scraped from the following sources:
 * [FiveThirtyEight](https://projects.fivethirtyeight.com/soccer-predictions/)
 
 # TO-DO List
-* Add dependencies to install along with ScraperFC
 * Add an example Jupyter Notebook
 * Add capability to scrape player data from FBRef and Understat
 * Add capability to scrape Situation, Formation, Game state, Timing, Shot zones, Attack speed, and Result stats for teams from Understat
