@@ -12,5 +12,10 @@ Data can be scraped from the following sources:
 * [Understat](https://understat.com/)
 * [FiveThirtyEight](https://projects.fivethirtyeight.com/soccer-predictions/)
 
+# TO-DO List
+* Add dependencies to install along with ScraperFC
+* Add capability to scrape player data from FBRef and Understat
+* Add capability to scrape Situation, Formation, Game state, Timing, Shot zones, Attack speed, and Result stats for teams from Understat
+
 # Contact
 I'd love to hear your feedback, errors, or recommendations! You can reach me via email at osmour043@gmail.com or my Twitter handle is [@owen_seymour](https://twitter.com/owen_seymour).
