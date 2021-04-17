@@ -14,4 +14,4 @@ scraper.close() # close Selenium webdriver
     * ```league```: The league the match was a part of. The supported leagues are "EPL", "La Liga", "Bundesliga", "Serie A", and "Ligue 1".
     * ```save```: Boolean variable for whether to save the output table to a CSV or not. Default value is False.
 * Outputs
-        Pandas DataFrame containing the matches from the chosen season and league.
+    * Pandas DataFrame containing the matches from the chosen season and league.
