@@ -7,3 +7,8 @@ scraper = sfc.ScraperFC()
 # scrape data
 scraper.close() # close Selenium webdriver
 ```
+
+# scrape_matches(year, league, save=False)
+* Inputs
+* Outputs
+    * A pandas 
