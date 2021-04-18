@@ -15,9 +15,11 @@ Data can be scraped from the following sources:
 
 ---
 
+# Currently working on
+* Ability to scrape player data from FBRef and Understat
+
 # TO-DO List
-* Add capability to scrape player data from FBRef and Understat **(currently in progress)**
-* Add capability to scrape Situation, Formation, Game state, Timing, Shot zones, Attack speed, and Result stats for teams from Understat
+* Ability to scrape Situation, Formation, Game state, Timing, Shot zones, Attack speed, and Result stats for teams from Understat
 
 ---
 
