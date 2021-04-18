@@ -2,15 +2,15 @@ This is ScraperFC, a Python package that I hope will give more people access to 
 
 ---
 
-# Installation
+## Installation
 ```$ pip install ScraperFC```
 
-# Usage
-There is a Jupyter Notebook the home directory of the repository that includes examples for scraping with the FBRef, Understat, and FiveThirtyEight modules. For complete documentation, see the other pages in this wiki.
+## Usage
+There is a Jupyter notebook in the home directory of the repository that includes examples for scraping with the FBRef, Understat, and FiveThirtyEight modules. For complete documentation, see the other pages in this wiki.
 
 ---
 
-# Sources
+## Sources
 Data can be scraped from the following sources:
 * [FBRef](https://fbref.com/en/)
 * [Understat](https://understat.com/)
@@ -18,13 +18,13 @@ Data can be scraped from the following sources:
 
 ---
 
-# Currently working on
+## Currently working on
 * Ability to scrape player data from FBRef and Understat
 
-# TO-DO List
+## TO-DO List
 * Ability to scrape Situation, Formation, Game state, Timing, Shot zones, Attack speed, and Result stats for teams from Understat
 
 ---
 
-# Contact
+## Contact
 I'd love to hear your feedback, errors, or recommendations! You can reach me via email at osmour043@gmail.com or my Twitter handle is [@owen_seymour](https://twitter.com/owen_seymour).
