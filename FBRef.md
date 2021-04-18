@@ -18,7 +18,7 @@ Match data, seasonal squad data, and seasonal player data can be scraped from FB
     * [Misc](#scrape_miscyear-league-normalize)
     * [All tables above](#scrape_seasonyear-league-normalize)
 
-# Import
+# *Import*
 ```
 import ScraperFC as sfc
 scraper = sfc.FBRef()
