@@ -1,5 +1,7 @@
 Within the ScraperFC package there is also a ScraperFC module that can scrape seasonal match data from the other 3 sources in one command.
 
+---
+
 # Import
 ```
 import ScraperFC as sfc
@@ -8,7 +10,9 @@ scraper = sfc.ScraperFC()
 scraper.close() # close Selenium webdriver
 ```
 
-# scrape_matches(year, league, save=False)
+---
+
+## scrape_matches(year, league, save=False)
 * Inputs
     * ```year```: The calendar year the season ended in. E.g. for the 2019/2020 season, enter 2020 (type int, not string).
     * ```league```: The league the match was a part of. The supported leagues are "EPL", "La Liga", "Bundesliga", "Serie A", and "Ligue 1".
