@@ -1,4 +1,4 @@
-The FiveThirtyEight module scrapes match data provided by FiveThirtyEight. Currently, only the EPL is supported.
+The FiveThirtyEight module scrapes match data provided by FiveThirtyEight. Currently, the EPL, La Liga, Bundesliga, Serie A, and Ligue 1 are supported.
 
 ---
 
