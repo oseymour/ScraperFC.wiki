@@ -26,7 +26,7 @@ scraper = sfc.FBRef()
 scraper.close() # close Selenium webdriver
 ```
 
-# scrape_match(link, league)
+    # scrape_match(link, league)
 * Inputs
     * ```link```: URL to the match to be scraped
     * ```league```: The league the match was a part of. The supported leagues are "EPL", "La Liga", "Bundesliga", "Serie A", and "Ligue 1".
