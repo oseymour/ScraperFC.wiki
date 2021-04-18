@@ -1,5 +1,5 @@
 Match data, seasonal squad data, and seasonal player data can be scraped from FBRef for the EPL, La Liga, Bundesliga, Serie A, and Ligue 1.
-___
+
 * Match data
     * [Individual match](#scrape_matchlink-league)
     * [Season of matches](#scrape_matchesyear-league-save)
@@ -18,6 +18,8 @@ ___
     * [Misc](#scrape_miscyear-league-normalize)
     * [All tables above](#scrape_seasonyear-league-normalize)
 
+---
+
 # Import
 ```
 import ScraperFC as sfc
@@ -26,14 +28,18 @@ scraper = sfc.FBRef()
 scraper.close() # close Selenium webdriver
 ```
 
-# scrape_match(link, league)
+---
+
+# Match Data
+
+## scrape_match(link, league)
 * Inputs
     * ```link```: URL to the match to be scraped
     * ```league```: The league the match was a part of. The supported leagues are "EPL", "La Liga", "Bundesliga", "Serie A", and "Ligue 1".
 * Outputs
     * A Pandas series containing the data from the scraped match.
 
-# scrape_matches(year, league, save=False)
+## scrape_matches(year, league, save=False)
 * Inputs
    * ```year```: The calendar year the season ended in. E.g. for the 2019/2020 season, enter 2020 (type int, not string).
    * ```league```: The league to be scraped. The supported leagues are "EPL", "La Liga", "Bundesliga", "Serie A", and "Ligue 1".
@@ -41,7 +47,11 @@ scraper.close() # close Selenium webdriver
 * Outputs
     * Pandas DataFrame containing all the matches of the scraped season.
 
-# scrape_league_table(year, league, normalize=False)
+---
+
+# Seasonal squad and player stats
+
+## scrape_league_table(year, league, normalize=False)
 * Inputs
     * ```year```: The calendar year the season ended in. E.g. for the 2019/2020 season, enter 2020 (type int, not string).
     * ```league```: The source league of the data. The only supported leagues are the "EPL", "La Liga", "Bundesliga", "Serie A", "Ligue 1".
