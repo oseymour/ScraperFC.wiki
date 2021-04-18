@@ -33,7 +33,7 @@ scraper.close() # close Selenium webdriver
 * Outputs
     * A Pandas series containing the data from the scraped match.
 
-# scrape_matches(year, league, save)
+# scrape_matches(year, league, save=False)
 * Inputs
    * ```year```: The calendar year the season ended in. E.g. for the 2019/2020 season, enter 2020 (type int, not string).
    * ```league```: The league to be scraped. The supported leagues are "EPL", "La Liga", "Bundesliga", "Serie A", and "Ligue 1".
@@ -41,106 +41,129 @@ scraper.close() # close Selenium webdriver
 * Outputs
     * Pandas DataFrame containing all the matches of the scraped season.
 
-# scrape_league_table(year, league, normalize)
+# scrape_league_table(year, league, normalize=False)
 * Inputs
-	* ```year```: The calendar year the season ended in. E.g. for the 2019/2020 season, enter 2020 (type int, not string).
-	* ```league```: The source league of the data. The only supported leagues are the "EPL", "La Liga", "Bundesliga", "Serie A", "Ligue 1".
-	* ```normalize```: Boolean option to normalize the table to per 90. Default value is false.
+    * ```year```: The calendar year the season ended in. E.g. for the 2019/2020 season, enter 2020 (type int, not string).
+    * ```league```: The source league of the data. The only supported leagues are the "EPL", "La Liga", "Bundesliga", "Serie A", "Ligue 1".
+    * ```normalize```: Boolean option to normalize the table to per 90. Default value is false.
 * Outputs
-	* Pandas DataFrame containing the league table.
+    * Pandas DataFrame containing the league table.
 
-# scrape_standard(year, league, normalize)
+# scrape_standard(year, league, normalize=False, player=False)
 * Inputs
-	* ```year```: The calendar year the season ended in. E.g. for the 2019/2020 season, enter 2020 (type int, not string).
-	* ```league```: The source league of the data. The only supported leagues are the "EPL", "La Liga", "Bundesliga", "Serie A", "Ligue 1".
-	* ```normalize```: Boolean option to normalize the table to per 90. Default value is false.
+    * ```year```: The calendar year the season ended in. E.g. for the 2019/2020 season, enter 2020 (type int, not string).
+    * ```league```: The source league of the data. The only supported leagues are the "EPL", "La Liga", "Bundesliga", "Serie A", "Ligue 1".
+    * ```normalize```: Boolean option to normalize the table to per 90. Default value is false.
+    * ```player```: Boolean option to scrape player data instead of squad data. Default value is false.
 * Outputs
-	* 2 Pandas DataFrames, one containing stats for the squads (e.g. goals for), the other with stats versus the squads (e.g. goals against)
+    * If scraping squad stats: 2 Pandas DataFrames, one containing stats for the squads (e.g. goals for), the other with stats versus the squads (e.g. goals against)
+    * If scraping player stats: 1 Pandas DataFrame
 
-# scrape_gk(year, league, normalize)
+# scrape_gk(year, league, normalize=False, player=False)
 * Inputs
-	* ```year```: The calendar year the season ended in. E.g. for the 2019/2020 season, enter 2020 (type int, not string).
-	* ```league```: The source league of the data. The only supported leagues are the "EPL", "La Liga", "Bundesliga", "Serie A", "Ligue 1".
-	* ```normalize```: Boolean option to normalize the table to per 90. Default value is false.
+    * ```year```: The calendar year the season ended in. E.g. for the 2019/2020 season, enter 2020 (type int, not string).
+    * ```league```: The source league of the data. The only supported leagues are the "EPL", "La Liga", "Bundesliga", "Serie A", "Ligue 1".
+    * ```normalize```: Boolean option to normalize the table to per 90. Default value is false.
+    * ```player```: Boolean option to scrape player data instead of squad data. Default value is false.
 * Outputs
-	* 2 Pandas DataFrames, one containing stats for the squads (e.g. goals for), the other with stats versus the squads (e.g. goals against)
+    * If scraping squad stats: 2 Pandas DataFrames, one containing stats for the squads (e.g. goals for), the other with stats versus the squads (e.g. goals against)
+    * If scraping player stats: 1 Pandas DataFrame
 
-# scrape_adv_gk(year, league, normalize)
+# scrape_adv_gk(year, league, normalize=False, player=False)
 * Inputs
-	* ```year```: The calendar year the season ended in. E.g. for the 2019/2020 season, enter 2020 (type int, not string).
-	* ```league```: The source league of the data. The only supported leagues are the "EPL", "La Liga", "Bundesliga", "Serie A", "Ligue 1".
-	* ```normalize```: Boolean option to normalize the table to per 90. Default value is false.
+    * ```year```: The calendar year the season ended in. E.g. for the 2019/2020 season, enter 2020 (type int, not string).
+    * ```league```: The source league of the data. The only supported leagues are the "EPL", "La Liga", "Bundesliga", "Serie A", "Ligue 1".
+    * ```normalize```: Boolean option to normalize the table to per 90. Default value is false.
+    * ```player```: Boolean option to scrape player data instead of squad data. Default value is false.
 * Outputs
-	* 2 Pandas DataFrames, one containing stats for the squads (e.g. goals for), the other with stats versus the squads (e.g. goals against)
+    * If scraping squad stats: 2 Pandas DataFrames, one containing stats for the squads (e.g. goals for), the other with stats versus the squads (e.g. goals against)
+    * If scraping player stats: 1 Pandas DataFrame
 
-# scrape_shooting(year, league, normalize)
+# scrape_shooting(year, league, normalize=False, player=False)
 * Inputs
-	* ```year```: The calendar year the season ended in. E.g. for the 2019/2020 season, enter 2020 (type int, not string).
-	* ```league```: The source league of the data. The only supported leagues are the "EPL", "La Liga", "Bundesliga", "Serie A", "Ligue 1".
-	* ```normalize```: Boolean option to normalize the table to per 90. Default value is false.
+    * ```year```: The calendar year the season ended in. E.g. for the 2019/2020 season, enter 2020 (type int, not string).
+    * ```league```: The source league of the data. The only supported leagues are the "EPL", "La Liga", "Bundesliga", "Serie A", "Ligue 1".
+    * ```normalize```: Boolean option to normalize the table to per 90. Default value is false.
+    * ```player```: Boolean option to scrape player data instead of squad data. Default value is false.
 * Outputs
-	* 2 Pandas DataFrames, one containing stats for the squads (e.g. goals for), the other with stats versus the squads (e.g. goals against)
+    * If scraping squad stats: 2 Pandas DataFrames, one containing stats for the squads (e.g. goals for), the other with stats versus the squads (e.g. goals against)
+    * If scraping player stats: 1 Pandas DataFrame
 
-# scrape_passing(year, league, normalize)
+# scrape_passing(year, league, normalize=False, player=False)
 * Inputs
-	* ```year```: The calendar year the season ended in. E.g. for the 2019/2020 season, enter 2020 (type int, not string).
-	* ```league```: The source league of the data. The only supported leagues are the "EPL", "La Liga", "Bundesliga", "Serie A", "Ligue 1".
-	* ```normalize```: Boolean option to normalize the table to per 90. Default value is false.
+    * ```year```: The calendar year the season ended in. E.g. for the 2019/2020 season, enter 2020 (type int, not string).
+    * ```league```: The source league of the data. The only supported leagues are the "EPL", "La Liga", "Bundesliga", "Serie A", "Ligue 1".
+    * ```normalize```: Boolean option to normalize the table to per 90. Default value is false.
+    * ```player```: Boolean option to scrape player data instead of squad data. Default value is false.
 * Outputs
-	* 2 Pandas DataFrames, one containing stats for the squads (e.g. goals for), the other with stats versus the squads (e.g. goals against)
+    * If scraping squad stats: 2 Pandas DataFrames, one containing stats for the squads (e.g. goals for), the other with stats versus the squads (e.g. goals against)
+    * If scraping player stats: 1 Pandas DataFrame
 
-# scrape_passing_types(year, league, normalize)
+# scrape_passing_types(year, league, normalize=False, player=False)
 * Inputs
-	* ```year```: The calendar year the season ended in. E.g. for the 2019/2020 season, enter 2020 (type int, not string).
-	* ```league```: The source league of the data. The only supported leagues are the "EPL", "La Liga", "Bundesliga", "Serie A", "Ligue 1".
-	* ```normalize```: Boolean option to normalize the table to per 90. Default value is false.
+    * ```year```: The calendar year the season ended in. E.g. for the 2019/2020 season, enter 2020 (type int, not string).
+    * ```league```: The source league of the data. The only supported leagues are the "EPL", "La Liga", "Bundesliga", "Serie A", "Ligue 1".
+    * ```normalize```: Boolean option to normalize the table to per 90. Default value is false.
+    * ```player```: Boolean option to scrape player data instead of squad data. Default value is false.
 * Outputs
-	* 2 Pandas DataFrames, one containing stats for the squads (e.g. goals for), the other with stats versus the squads (e.g. goals against)
+    * If scraping squad stats: 2 Pandas DataFrames, one containing stats for the squads (e.g. goals for), the other with stats versus the squads (e.g. goals against)
+    * If scraping player stats: 1 Pandas DataFrame
 
-# scrape_goal_shot_creation(year, league, normalize)
+# scrape_goal_shot_creation(year, league, normalize=False, player=False)
 * Inputs
-	* ```year```: The calendar year the season ended in. E.g. for the 2019/2020 season, enter 2020 (type int, not string).
-	* ```league```: The source league of the data. The only supported leagues are the "EPL", "La Liga", "Bundesliga", "Serie A", "Ligue 1".
-	* ```normalize```: Boolean option to normalize the table to per 90. Default value is false.
+    * ```year```: The calendar year the season ended in. E.g. for the 2019/2020 season, enter 2020 (type int, not string).
+    * ```league```: The source league of the data. The only supported leagues are the "EPL", "La Liga", "Bundesliga", "Serie A", "Ligue 1".
+    * ```normalize```: Boolean option to normalize the table to per 90. Default value is false.
+    * ```player```: Boolean option to scrape player data instead of squad data. Default value is false.
 * Outputs
-	* 2 Pandas DataFrames, one containing stats for the squads (e.g. goals for), the other with stats versus the squads (e.g. goals against)
+    * If scraping squad stats: 2 Pandas DataFrames, one containing stats for the squads (e.g. goals for), the other with stats versus the squads (e.g. goals against)
+    * If scraping player stats: 1 Pandas DataFrame
 
-# scrape_defensive(year, league, normalize)
+# scrape_defensive(year, league, normalize=False, player=False)
 * Inputs
-	* ```year```: The calendar year the season ended in. E.g. for the 2019/2020 season, enter 2020 (type int, not string).
-	* ```league```: The source league of the data. The only supported leagues are the "EPL", "La Liga", "Bundesliga", "Serie A", "Ligue 1".
-	* ```normalize```: Boolean option to normalize the table to per 90. Default value is false.
+    * ```year```: The calendar year the season ended in. E.g. for the 2019/2020 season, enter 2020 (type int, not string).
+    * ```league```: The source league of the data. The only supported leagues are the "EPL", "La Liga", "Bundesliga", "Serie A", "Ligue 1".
+    * ```normalize```: Boolean option to normalize the table to per 90. Default value is false.
+    * ```player```: Boolean option to scrape player data instead of squad data. Default value is false.
 * Outputs
-	* 2 Pandas DataFrames, one containing stats for the squads (e.g. goals for), the other with stats versus the squads (e.g. goals against)
+    * If scraping squad stats: 2 Pandas DataFrames, one containing stats for the squads (e.g. goals for), the other with stats versus the squads (e.g. goals against)
+    * If scraping player stats: 1 Pandas DataFrame
 
-# scrape_possession(year, league, normalize)
+# scrape_possession(year, league, normalize=False, player=False)
 * Inputs
-	* ```year```: The calendar year the season ended in. E.g. for the 2019/2020 season, enter 2020 (type int, not string).
-	* ```league```: The source league of the data. The only supported leagues are the "EPL", "La Liga", "Bundesliga", "Serie A", "Ligue 1".
-	* ```normalize```: Boolean option to normalize the table to per 90. Default value is false.
+    * ```year```: The calendar year the season ended in. E.g. for the 2019/2020 season, enter 2020 (type int, not string).
+    * ```league```: The source league of the data. The only supported leagues are the "EPL", "La Liga", "Bundesliga", "Serie A", "Ligue 1".
+    * ```normalize```: Boolean option to normalize the table to per 90. Default value is false.
+    * ```player```: Boolean option to scrape player data instead of squad data. Default value is false.
 * Outputs
-	* 2 Pandas DataFrames, one containing stats for the squads (e.g. goals for), the other with stats versus the squads (e.g. goals against)
+    * If scraping squad stats: 2 Pandas DataFrames, one containing stats for the squads (e.g. goals for), the other with stats versus the squads (e.g. goals against)
+    * If scraping player stats: 1 Pandas DataFrame
 
-# scrape_playing_time(year, league, normalize)
+# scrape_playing_time(year, league, normalize=False, player=False)
 * Inputs
-	* ```year```: The calendar year the season ended in. E.g. for the 2019/2020 season, enter 2020 (type int, not string).
-	* ```league```: The source league of the data. The only supported leagues are the "EPL", "La Liga", "Bundesliga", "Serie A", "Ligue 1".
-	* ```normalize```: Boolean option to normalize the table to per 90. Default value is false.
+    * ```year```: The calendar year the season ended in. E.g. for the 2019/2020 season, enter 2020 (type int, not string).
+    * ```league```: The source league of the data. The only supported leagues are the "EPL", "La Liga", "Bundesliga", "Serie A", "Ligue 1".
+    * ```normalize```: Boolean option to normalize the table to per 90. Default value is false.
+    * ```player```: Boolean option to scrape player data instead of squad data. Default value is false.
 * Outputs
-	* 2 Pandas DataFrames, one containing stats for the squads (e.g. goals for), the other with stats versus the squads (e.g. goals against)
+    * If scraping squad stats: 2 Pandas DataFrames, one containing stats for the squads (e.g. goals for), the other with stats versus the squads (e.g. goals against)
+    * If scraping player stats: 1 Pandas DataFrame
 
-# scrape_misc(year, league, normalize)
+# scrape_misc(year, league, normalize=False, player=False)
 * Inputs
-	* ```year```: The calendar year the season ended in. E.g. for the 2019/2020 season, enter 2020 (type int, not string).
-	* ```league```: The source league of the data. The only supported leagues are the "EPL", "La Liga", "Bundesliga", "Serie A", "Ligue 1".
-	* ```normalize```: Boolean option to normalize the table to per 90. Default value is false.
+    * ```year```: The calendar year the season ended in. E.g. for the 2019/2020 season, enter 2020 (type int, not string).
+    * ```league```: The source league of the data. The only supported leagues are the "EPL", "La Liga", "Bundesliga", "Serie A", "Ligue 1".
+    * ```normalize```: Boolean option to normalize the table to per 90. Default value is false.
+    * ```player```: Boolean option to scrape player data instead of squad data. Default value is false.
 * Outputs
-	* 2 Pandas DataFrames, one containing stats for the squads (e.g. goals for), the other with stats versus the squads (e.g. goals against)
+    * If scraping squad stats: 2 Pandas DataFrames, one containing stats for the squads (e.g. goals for), the other with stats versus the squads (e.g. goals against)
+    * If scraping player stats: 1 Pandas DataFrame
 
-# scrape_season(year, league, normalize)
+# scrape_season(year, league, normalize=False, player=False)
 * Inputs
-	* ```year```: The calendar year the season ended in. E.g. for the 2019/2020 season, enter 2020 (type int, not string).
-	* ```league```: The source league of the data. The only supported leagues are the "EPL", "La Liga", "Bundesliga", "Serie A", "Ligue 1".
-	* ```normalize```: Boolean option to normalize the table to per 90. Default value is false.
+    * ```year```: The calendar year the season ended in. E.g. for the 2019/2020 season, enter 2020 (type int, not string).
+    * ```league```: The source league of the data. The only supported leagues are the "EPL", "La Liga", "Bundesliga", "Serie A", "Ligue 1".
+    * ```normalize```: Boolean option to normalize the table to per 90. Default value is false.
+    * ```player```: Boolean option to scrape player data instead of squad data. Default value is false.
 * Outputs
-	* A dict, containing the outputs of the above functions for scraping squad seasonal data.
+    * A dict, containing the outputs of the above functions for scraping seasonal data.
