@@ -5,6 +5,9 @@ This is ScraperFC, a Python package that I hope will give more people access to 
 # Installation
 ```$ pip install ScraperFC```
 
+# Usage
+There is a Jupyter Notebook the home directory of the repository that includes examples for scraping with the FBRef, Understat, and FiveThirtyEight modules. For complete documentation, see the other pages in this wiki.
+
 ---
 
 # Sources
