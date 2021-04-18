@@ -3,7 +3,7 @@ Match data and seasonal squad data can be scraped from FBRef for the EPL, La Lig
 * Match data
     * [Individual match](#scrape_matchlink-league)
     * [Season of matches](#scrape_matchesyear-league-save)
-* Seasonal squad data
+* Seasonal squad or player data
     * [League table](#scrape_league_tableyear-league-normalize)
     * [Standard](#scrape_standardyear-league-normalize)
     * [GK](#scrape_gkyear-league-normalize)
