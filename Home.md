@@ -22,6 +22,8 @@ Data can be scraped from the following sources:
 * Ability to scrape player data from FBRef and Understat
 
 ## TO-DO List
+* Scrape all of the match log team metrics from FBRef and Understat
+* Include player metrics in the match log scraping from FBRef and Understat
 * Ability to scrape Situation, Formation, Game state, Timing, Shot zones, Attack speed, and Result stats for teams from Understat
 
 ---
