@@ -4,7 +4,7 @@ To see what columns titles/headers mean, please go to the appropriate table on F
 
 * Match data
     * [Individual match](#scrape_matchlink-league)
-    * [Season of matches](#scrape_matchesyear-league-save)
+    * [Season of matches](#scrape_matchesyear-league-savefalse)
 * Seasonal squad or player data
     * [League table](#scrape_league_tableyear-league-normalizefalse)
     * [Standard](#scrape_standardyear-league-normalizefalse-playerfalse)
