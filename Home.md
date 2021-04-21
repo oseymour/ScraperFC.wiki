@@ -13,17 +13,22 @@ There is a Jupyter notebook in the home directory of the repository that include
 ## Sources
 Data can be scraped from the following sources:
 * [FBRef](https://fbref.com/en/)
+    * Match data
+    * Seasonal squad data
+    * Seasonal player data
 * [Understat](https://understat.com/)
+    * Match data
+    * Season tables
 * [FiveThirtyEight](https://projects.fivethirtyeight.com/soccer-predictions/)
+    * Match data
 
 ---
 
 ## Currently working on
-* Ability to scrape player data from FBRef and Understat
+* Scrape all of the team match data from FBRef and Understat
 
 ## TO-DO List
-* Scrape all of the match log team metrics from FBRef and Understat
-* Include player metrics in the match log scraping from FBRef and Understat
+* Include player match data when scraping matches from FBRef and Understat
 * Ability to scrape Situation, Formation, Game state, Timing, Shot zones, Attack speed, and Result stats for teams from Understat
 
 ---
