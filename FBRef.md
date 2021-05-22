@@ -2,6 +2,9 @@ Match data, seasonal squad data, and seasonal player data can be scraped from FB
 
 To see what columns titles/headers mean, please go to the appropriate table on FBRef and hover over the column of interest or clicking on "Glossary".
 
+* Helper functions
+    * [Get season link](#get_season_linkself-year-league)
+    * [Get match links](#get_match_linksself-year-league)
 * Match data
     * [Individual match](#scrape_matchlink-league)
     * [Season of matches](#scrape_matchesyear-league-savefalse)
@@ -29,6 +32,14 @@ scraper = sfc.FBRef()
 # scrape data
 scraper.close() # close Selenium webdriver
 ```
+
+---
+
+# Helper functions
+
+## get_season_link(self, year, league)
+
+## get_match_links(self, year, league)
 
 ---
 
