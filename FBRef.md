@@ -6,7 +6,7 @@ To see what columns titles/headers mean, please go to the appropriate table on F
     * [Get season link](#get_season_linkself-year-league)
     * [Get match links](#get_match_linksself-year-league)
 * Match data
-    * [Individual match](#scrape_matchlink-league)
+    * [Individual match](#scrape_matchlink-year-league)
     * [Season of matches](#scrape_matchesyear-league-savefalse)
 * Seasonal squad or player data
     * [League table](#scrape_league_tableyear-league-normalizefalse)
@@ -38,25 +38,36 @@ scraper.close() # close Selenium webdriver
 # Helper functions
 
 ## get_season_link(self, year, league)
+* Inputs
+    * ```year```: The calendar year the season ended in. E.g. for the 2019/2020 season, enter 2020 (type int, not string).
+    * ```league```: The league the match was a part of. The supported leagues are "EPL", "La Liga", "Bundesliga", "Serie A", and "Ligue 1".
+* Outputs
+    * A string of the URL to the chosen season and league on FBRef.
 
 ## get_match_links(self, year, league)
+* Inputs
+    * ```year```: The calendar year the season ended in. E.g. for the 2019/2020 season, enter 2020 (type int, not string).
+    * ```league```: The league the match was a part of. The supported leagues are "EPL", "La Liga", "Bundesliga", "Serie A", and "Ligue 1".
+* Outputs
+    * A list of links to the match reports of the chosen season and league on FBRef.
 
 ---
 
 # Match Data
 
-## scrape_match(link, league)
+## scrape_match(link, year, league)
 * Inputs
     * ```link```: URL to the match to be scraped
+    * ```year```: The calendar year the season ended in. E.g. for the 2019/2020 season, enter 2020 (type int, not string).
     * ```league```: The league the match was a part of. The supported leagues are "EPL", "La Liga", "Bundesliga", "Serie A", and "Ligue 1".
 * Outputs
     * A Pandas series containing the data from the scraped match.
 
 ## scrape_matches(year, league, save=False)
 * Inputs
-   * ```year```: The calendar year the season ended in. E.g. for the 2019/2020 season, enter 2020 (type int, not string).
-   * ```league```: The league to be scraped. The supported leagues are "EPL", "La Liga", "Bundesliga", "Serie A", and "Ligue 1".
-   * ```save```: A boolean option to save the output dataframe to a CSV. Default value is false.
+    * ```year```: The calendar year the season ended in. E.g. for the 2019/2020 season, enter 2020 (type int, not string).
+    * ```league```: The league to be scraped. The supported leagues are "EPL", "La Liga", "Bundesliga", "Serie A", and "Ligue 1".
+    * ```save```: A boolean option to save the output dataframe to a CSV. Default value is false.
 * Outputs
     * Pandas DataFrame containing all the matches of the scraped season.
 
