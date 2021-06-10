@@ -1,11 +1,12 @@
 Match data, seasonal squad data, and seasonal player data can be scraped from FBRef for the EPL, La Liga, Bundesliga, Serie A, and Ligue 1.
 
-To see what columns titles/headers mean, please go to the appropriate table on FBRef and hover over the column of interest or clicking on "Glossary".
+To see what columns titles/headers mean, please go to the appropriate table on FBRef and hover over the column of interest or click on "Glossary".
 
 * Helper functions
     * [Get season link](#get_season_linkself-year-league)
     * [Get match links](#get_match_linksself-year-league)
 * Match data
+    * Note: player match data is automatically scraped in the 2017/18 season and later. "Home Player Stats" and "Away Player Stats" columns are in the returned Pandas DataFrames.
     * [Individual match](#scrape_matchlink-year-league)
     * [Season of matches](#scrape_matchesyear-league-savefalse)
 * Seasonal squad or player data
