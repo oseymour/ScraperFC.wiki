@@ -1,4 +1,4 @@
-Match data, league tables, and various other team data from the EPL, La Liga, Bundesliga, Serie A, and Ligue 1 can be scraped from Understat at this time.
+Team match data, league tables, and various other team data from the EPL, La Liga, Bundesliga, Serie A, and Ligue 1 can be scraped from Understat at this time.
 
 ---
 
