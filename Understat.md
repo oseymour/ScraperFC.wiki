@@ -76,7 +76,7 @@ scraper.close() # close Selenium webdriver
     * ```league```: The source league of the data. The only supported leagues are the "EPL", "La Liga", "Bundesliga", "Serie A", "Ligue 1".
     * ```normalize```: Boolean option to normalize the table to per 90. Default value is false.
 * Outputs
-    * Pandas DataFrame with the game states data for each team in the chosen league and year.
+    * Pandas DataFrame with the game state data for each team in the chosen league and year.
 
 ## scrape_timing(year, league, normalize=False)
 * Inputs
@@ -84,7 +84,7 @@ scraper.close() # close Selenium webdriver
     * ```league```: The source league of the data. The only supported leagues are the "EPL", "La Liga", "Bundesliga", "Serie A", "Ligue 1".
     * ```normalize```: Boolean option to normalize the table to per 90. Default value is false.
 * Outputs
-    * NOT FUNCTIONAL YET. COMING SOON
+    * Pandas DataFrame with the timing data for each team in the chosen league and year.
 
 ## scrape_shot_zones(year, league, normalize=False)
 * Inputs
@@ -92,7 +92,7 @@ scraper.close() # close Selenium webdriver
     * ```league```: The source league of the data. The only supported leagues are the "EPL", "La Liga", "Bundesliga", "Serie A", "Ligue 1".
     * ```normalize```: Boolean option to normalize the table to per 90. Default value is false.
 * Outputs
-    * NOT FUNCTIONAL YET. COMING SOON
+    * Pandas DataFrame with the shot zones data for each team in the chosen league and year.
 
 ## scrape_attack_speed(year, league, normalize=False)
 * Inputs
