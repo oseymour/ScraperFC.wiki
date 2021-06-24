@@ -1,4 +1,4 @@
-Match data, seasonal squad data, and seasonal player data can be scraped from FBRef for the EPL, La Liga, Bundesliga, Serie A, and Ligue 1.
+Match data, seasonal squad data, and seasonal player data can be scraped from FBRef for the EPL, La Liga, Bundesliga, Serie A, Ligue 1, and MLS.
 
 To see what columns titles/headers mean, please go to the appropriate table on FBRef and hover over the column of interest or click on "Glossary".
 
@@ -41,14 +41,14 @@ scraper.close() # close Selenium webdriver
 ## get_season_link(self, year, league)
 * Inputs
     * ```year```: The calendar year the season ended in. E.g. for the 2019/2020 season, enter 2020 (type int, not string).
-    * ```league```: The league the match was a part of. The supported leagues are "EPL", "La Liga", "Bundesliga", "Serie A", and "Ligue 1".
+    * ```league```: The league the match was a part of. The supported leagues are listed at the top of the page.
 * Outputs
     * A string of the URL to the chosen season and league on FBRef.
 
 ## get_match_links(self, year, league)
 * Inputs
     * ```year```: The calendar year the season ended in. E.g. for the 2019/2020 season, enter 2020 (type int, not string).
-    * ```league```: The league the match was a part of. The supported leagues are "EPL", "La Liga", "Bundesliga", "Serie A", and "Ligue 1".
+    * ```league```: The league the match was a part of. The supported leagues are listed at the top of the page.
 * Outputs
     * A list of links to the match reports of the chosen season and league on FBRef.
 
@@ -60,14 +60,14 @@ scraper.close() # close Selenium webdriver
 * Inputs
     * ```link```: URL to the match to be scraped
     * ```year```: The calendar year the season ended in. E.g. for the 2019/2020 season, enter 2020 (type int, not string).
-    * ```league```: The league the match was a part of. The supported leagues are "EPL", "La Liga", "Bundesliga", "Serie A", and "Ligue 1".
+    * ```league```: The league the match was a part of. The supported leagues are listed at the top of the page.
 * Outputs
     * A Pandas series containing the data from the scraped match.
 
 ## scrape_matches(year, league, save=False)
 * Inputs
     * ```year```: The calendar year the season ended in. E.g. for the 2019/2020 season, enter 2020 (type int, not string).
-    * ```league```: The league to be scraped. The supported leagues are "EPL", "La Liga", "Bundesliga", "Serie A", and "Ligue 1".
+    * ```league```: The league to be scraped. The supported leagues are listed at the top of the page.
     * ```save```: A boolean option to save the output dataframe to a CSV. Default value is false.
 * Outputs
     * Pandas DataFrame containing all the matches of the scraped season.
@@ -79,15 +79,15 @@ scraper.close() # close Selenium webdriver
 ## scrape_league_table(year, league, normalize=False)
 * Inputs
     * ```year```: The calendar year the season ended in. E.g. for the 2019/2020 season, enter 2020 (type int, not string).
-    * ```league```: The source league of the data. The only supported leagues are the "EPL", "La Liga", "Bundesliga", "Serie A", "Ligue 1".
+    * ```league```: The source league of the data. The supported leagues are listed at the top of the page.
     * ```normalize```: Boolean option to normalize the table to per 90. Default value is false.
 * Outputs
-    * Pandas DataFrame containing the league table.
+    * Pandas DataFrame containing the league table. If league is "MLS", then two tables are returned. One for the Eastern conference and one for the Western.
 
 ## scrape_standard(year, league, normalize=False, player=False)
 * Inputs
     * ```year```: The calendar year the season ended in. E.g. for the 2019/2020 season, enter 2020 (type int, not string).
-    * ```league```: The source league of the data. The only supported leagues are the "EPL", "La Liga", "Bundesliga", "Serie A", "Ligue 1".
+    * ```league```: The source league of the data. The supported leagues are listed at the top of the page.
     * ```normalize```: Boolean option to normalize the table to per 90. Default value is false.
     * ```player```: Boolean option to scrape player data instead of squad data. Default value is false.
 * Outputs
@@ -97,7 +97,7 @@ scraper.close() # close Selenium webdriver
 ## scrape_gk(year, league, normalize=False, player=False)
 * Inputs
     * ```year```: The calendar year the season ended in. E.g. for the 2019/2020 season, enter 2020 (type int, not string).
-    * ```league```: The source league of the data. The only supported leagues are the "EPL", "La Liga", "Bundesliga", "Serie A", "Ligue 1".
+    * ```league```: The source league of the data. The supported leagues are listed at the top of the page.
     * ```normalize```: Boolean option to normalize the table to per 90. Default value is false.
     * ```player```: Boolean option to scrape player data instead of squad data. Default value is false.
 * Outputs
@@ -107,7 +107,7 @@ scraper.close() # close Selenium webdriver
 ## scrape_adv_gk(year, league, normalize=False, player=False)
 * Inputs
     * ```year```: The calendar year the season ended in. E.g. for the 2019/2020 season, enter 2020 (type int, not string).
-    * ```league```: The source league of the data. The only supported leagues are the "EPL", "La Liga", "Bundesliga", "Serie A", "Ligue 1".
+    * ```league```: The source league of the data. The supported leagues are listed at the top of the page.
     * ```normalize```: Boolean option to normalize the table to per 90. Default value is false.
     * ```player```: Boolean option to scrape player data instead of squad data. Default value is false.
 * Outputs
@@ -117,7 +117,7 @@ scraper.close() # close Selenium webdriver
 ## scrape_shooting(year, league, normalize=False, player=False)
 * Inputs
     * ```year```: The calendar year the season ended in. E.g. for the 2019/2020 season, enter 2020 (type int, not string).
-    * ```league```: The source league of the data. The only supported leagues are the "EPL", "La Liga", "Bundesliga", "Serie A", "Ligue 1".
+    * ```league```: The source league of the data. The supported leagues are listed at the top of the page.
     * ```normalize```: Boolean option to normalize the table to per 90. Default value is false.
     * ```player```: Boolean option to scrape player data instead of squad data. Default value is false.
 * Outputs
@@ -127,7 +127,7 @@ scraper.close() # close Selenium webdriver
 ## scrape_passing(year, league, normalize=False, player=False)
 * Inputs
     * ```year```: The calendar year the season ended in. E.g. for the 2019/2020 season, enter 2020 (type int, not string).
-    * ```league```: The source league of the data. The only supported leagues are the "EPL", "La Liga", "Bundesliga", "Serie A", "Ligue 1".
+    * ```league```: The source league of the data. The supported leagues are listed at the top of the page.
     * ```normalize```: Boolean option to normalize the table to per 90. Default value is false.
     * ```player```: Boolean option to scrape player data instead of squad data. Default value is false.
 * Outputs
@@ -137,7 +137,7 @@ scraper.close() # close Selenium webdriver
 ## scrape_passing_types(year, league, normalize=False, player=False)
 * Inputs
     * ```year```: The calendar year the season ended in. E.g. for the 2019/2020 season, enter 2020 (type int, not string).
-    * ```league```: The source league of the data. The only supported leagues are the "EPL", "La Liga", "Bundesliga", "Serie A", "Ligue 1".
+    * ```league```: The source league of the data. The supported leagues are listed at the top of the page.
     * ```normalize```: Boolean option to normalize the table to per 90. Default value is false.
     * ```player```: Boolean option to scrape player data instead of squad data. Default value is false.
 * Outputs
@@ -147,7 +147,7 @@ scraper.close() # close Selenium webdriver
 ## scrape_goal_shot_creation(year, league, normalize=False, player=False)
 * Inputs
     * ```year```: The calendar year the season ended in. E.g. for the 2019/2020 season, enter 2020 (type int, not string).
-    * ```league```: The source league of the data. The only supported leagues are the "EPL", "La Liga", "Bundesliga", "Serie A", "Ligue 1".
+    * ```league```: The source league of the data. The supported leagues are listed at the top of the page.
     * ```normalize```: Boolean option to normalize the table to per 90. Default value is false.
     * ```player```: Boolean option to scrape player data instead of squad data. Default value is false.
 * Outputs
@@ -157,7 +157,7 @@ scraper.close() # close Selenium webdriver
 ## scrape_defensive(year, league, normalize=False, player=False)
 * Inputs
     * ```year```: The calendar year the season ended in. E.g. for the 2019/2020 season, enter 2020 (type int, not string).
-    * ```league```: The source league of the data. The only supported leagues are the "EPL", "La Liga", "Bundesliga", "Serie A", "Ligue 1".
+    * ```league```: The source league of the data. The supported leagues are listed at the top of the page.
     * ```normalize```: Boolean option to normalize the table to per 90. Default value is false.
     * ```player```: Boolean option to scrape player data instead of squad data. Default value is false.
 * Outputs
@@ -167,7 +167,7 @@ scraper.close() # close Selenium webdriver
 ## scrape_possession(year, league, normalize=False, player=False)
 * Inputs
     * ```year```: The calendar year the season ended in. E.g. for the 2019/2020 season, enter 2020 (type int, not string).
-    * ```league```: The source league of the data. The only supported leagues are the "EPL", "La Liga", "Bundesliga", "Serie A", "Ligue 1".
+    * ```league```: The source league of the data. The supported leagues are listed at the top of the page.
     * ```normalize```: Boolean option to normalize the table to per 90. Default value is false.
     * ```player```: Boolean option to scrape player data instead of squad data. Default value is false.
 * Outputs
@@ -177,7 +177,7 @@ scraper.close() # close Selenium webdriver
 ## scrape_playing_time(year, league, normalize=False, player=False)
 * Inputs
     * ```year```: The calendar year the season ended in. E.g. for the 2019/2020 season, enter 2020 (type int, not string).
-    * ```league```: The source league of the data. The only supported leagues are the "EPL", "La Liga", "Bundesliga", "Serie A", "Ligue 1".
+    * ```league```: The source league of the data. The supported leagues are listed at the top of the page.
     * ```normalize```: Boolean option to normalize the table to per 90. Default value is false.
     * ```player```: Boolean option to scrape player data instead of squad data. Default value is false.
 * Outputs
@@ -187,7 +187,7 @@ scraper.close() # close Selenium webdriver
 ## scrape_misc(year, league, normalize=False, player=False)
 * Inputs
     * ```year```: The calendar year the season ended in. E.g. for the 2019/2020 season, enter 2020 (type int, not string).
-    * ```league```: The source league of the data. The only supported leagues are the "EPL", "La Liga", "Bundesliga", "Serie A", "Ligue 1".
+    * ```league```: The source league of the data. The supported leagues are listed at the top of the page.
     * ```normalize```: Boolean option to normalize the table to per 90. Default value is false.
     * ```player```: Boolean option to scrape player data instead of squad data. Default value is false.
 * Outputs
@@ -197,7 +197,7 @@ scraper.close() # close Selenium webdriver
 ## scrape_season(year, league, normalize=False, player=False)
 * Inputs
     * ```year```: The calendar year the season ended in. E.g. for the 2019/2020 season, enter 2020 (type int, not string).
-    * ```league```: The source league of the data. The only supported leagues are the "EPL", "La Liga", "Bundesliga", "Serie A", "Ligue 1".
+    * ```league```: The source league of the data. The supported leagues are listed at the top of the page.
     * ```normalize```: Boolean option to normalize the table to per 90. Default value is false.
     * ```player```: Boolean option to scrape player data instead of squad data. Default value is false.
 * Outputs
