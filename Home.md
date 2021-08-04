@@ -21,16 +21,9 @@ Data can be scraped from the following sources:
     * Season tables
 * [FiveThirtyEight](https://projects.fivethirtyeight.com/soccer-predictions/)
     * Match data
-
----
-
-## Currently working on
-* Include player match data when scraping matches from FBRef
-* Ability to scrape Situation, Formation, Game state, Timing, Shot zones, Attack speed, and Result stats for teams from Understat
-
-## TO-DO List
-* Scrape all of the team match data from FBRef and Understat
-* Include player match data when scraping matches from Understat
+* [WhoScored](https://www.whoscored.com/)
+    * Opta match data
+    * Opta event data
 
 ---
 
