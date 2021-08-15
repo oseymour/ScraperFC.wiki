@@ -54,6 +54,14 @@ scraper.close() # close Selenium webdriver
 * Outputs
     * Pandas DataFrame containing the league table.
 
+## scrape_home_away_tables(year, league, normalize=False)
+* Inputs
+    * ```year```: The calendar year the season ended in. E.g. for the 2019/2020 season, enter 2020 (type int, not string).
+    * ```league```: The source league of the data. The only supported leagues are the "EPL", "La Liga", "Bundesliga", "Serie A", "Ligue 1".
+    * ```normalize```: Boolean option to normalize the table to per 90. Default value is false.
+* Outputs
+    * home table, away table. Both as Pandas DataFrames
+
 ## scrape_situations(year, league)
 * Inputs
     * ```year```: The calendar year the season ended in. E.g. for the 2019/2020 season, enter 2020 (type int, not string).
