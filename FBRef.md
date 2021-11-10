@@ -78,9 +78,21 @@ scraper.close() # close Selenium webdriver
 ---
 
 ## scrape_complete_scouting_report(year, league, goalkeepers=False)
+* Inputs
+    * ```year```: The calendar year the season ended in. E.g. for the 2019/2020 season, enter 2020 (type int, not string). *YOU MUST ENTER THE CURRENT SEASON FOR ACCURATE DATA*. The FBRef scouting reports accumulate data from the past 365 days, so choosing a season besides the current season leads to a risk of getting data that doesn't correspond to the season.
+    * ```league```: The source league of the data. The supported leagues are listed at the top of the page.
+    * ```goalkeepers```: whether to scrape goalkeeper scouting reports. Default is false, which will only return goalkeepers. Setting to true will only return outfield players.
+* Outputs
+    * ```per90```: a Pandas DataFrame with the per 90 stats of each player
+    *```percentiles```: a Pandas DataFrame with the percentile of each stat for the players
 
 ## complete_report_from_player_link(player_link)
-
+* Inputs
+    * ```player_link```: A link to an FBRef player page
+* Outputs
+    * ```complete report```: A Pandas DataFrame of the unmodified complete scouting report table from FBRef. In case you want to parse it out your own way.
+    * ```per90```: a Pandas DataFrame with the per 90 stats of the player
+    *```percentiles```: a Pandas DataFrame with the percentile of each stat for the player
 ---
 
 # Seasonal squad and player stats
