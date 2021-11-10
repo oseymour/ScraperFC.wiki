@@ -10,7 +10,7 @@ To see what columns titles/headers mean, please go to the appropriate table on F
     * [Individual match](#scrape_matchlink-year-league)
     * [Season of matches](#scrape_matchesyear-league-savefalse)
 * Scouting reports
-    * [Entire league of players](#scrape_complete_scouting_reportsyear-league-goalkeepersfalse)
+    * [Entire league of players](#scrape_complete_scouting_reportyear-league-goalkeepersfalse)
     * [Single player](#complete_report_from_player_linkplayer_link)
 * Seasonal squad or player data
     * [League table](#scrape_league_tableyear-league-normalizefalse)
