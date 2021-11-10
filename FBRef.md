@@ -9,6 +9,9 @@ To see what columns titles/headers mean, please go to the appropriate table on F
     * Note: player match data is automatically scraped in the 2017/18 season and later. "Home Player Stats" and "Away Player Stats" columns are in the returned Pandas DataFrames.
     * [Individual match](#scrape_matchlink-year-league)
     * [Season of matches](#scrape_matchesyear-league-savefalse)
+* Scouting reports
+    * [Entire league of players](#scrape_complete_scouting_reportsyear-league-goalkeepersfalse)
+    * [Single player](#complete_report_from_player_linkplayer_link)
 * Seasonal squad or player data
     * [League table](#scrape_league_tableyear-league-normalizefalse)
     * [Standard](#scrape_standardyear-league-normalizefalse-playerfalse)
@@ -71,6 +74,12 @@ scraper.close() # close Selenium webdriver
     * ```save```: A boolean option to save the output dataframe to a CSV. Default value is false.
 * Outputs
     * Pandas DataFrame containing all the matches of the scraped season.
+
+---
+
+## scrape_complete_scouting_report(year, league, goalkeepers=False)
+
+## complete_report_from_player_link(player_link)
 
 ---
 
