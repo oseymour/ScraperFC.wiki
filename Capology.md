@@ -1,1 +1,9 @@
-This module crapes player salary data from Capology[capology.com].
+This module crapes player salary data from [Capology](www.capology.com).
+
+Example:
+```
+import ScraperFC as sfc
+scraper = sfc.Capology()
+salaries = scraper.scrape_salaries(year=2022, league="EPL", currency="usd")
+scraper.close()
+```
