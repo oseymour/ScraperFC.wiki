@@ -7,3 +7,5 @@ scraper = sfc.Capology()
 salaries = scraper.scrape_salaries(year=2022, league="EPL", currency="usd")
 scraper.close()
 ```
+
+## scrape_matches(year, league, currency)
