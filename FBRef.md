@@ -1,5 +1,13 @@
 Match data, seasonal squad data, and seasonal player data can be scraped from FBRef for the EPL, La Liga, Bundesliga, Serie A, Ligue 1, and MLS.
 
+Valid leagues are
+* "EPL"
+* "La Liga"
+* "Serie A"
+* "Bundesliga"
+* "Ligue 1"
+* "MLS"
+
 To see what columns titles/headers mean, please go to the appropriate table on FBRef and hover over the column of interest or click on "Glossary".
 
 * Helper functions
