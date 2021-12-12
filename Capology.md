@@ -1,0 +1,1 @@
+This module crapes player salary data from Capology[capology.com].
