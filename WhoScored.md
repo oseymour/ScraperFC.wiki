@@ -1,4 +1,4 @@
-This module scrapes Opta match data from WhoScored.
+This module scrapes Opta match data from WhoScored. Valid leagues are "EPL", "La Liga", "Serie A", "Bundesliga", "Ligue 1", "EFL Champpionship", "EFL1", and "EFL2".
 
 * Helper functions
     - get_season_link()
