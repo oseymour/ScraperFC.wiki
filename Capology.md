@@ -9,3 +9,8 @@ scraper.close()
 ```
 
 ## scrape_matches(year, league, currency)
+* Inputs
+    - ```year```:
+    - ```league```:
+    - ```currency```: one of "eur", "gbp", or "usd"
+* Returns: A Pandas DataFrame containing the scraped salaries for players in the league and year that were selected.
