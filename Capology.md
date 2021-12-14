@@ -15,6 +15,7 @@ Valid leagues are:
 * "Primeira Liga"
 * "Scottish PL"
 * "Super Lig"
+* "Belgian 1st Division"
 
 Example:
 ```
