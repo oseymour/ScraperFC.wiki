@@ -10,13 +10,6 @@ Valid leagues are
 * "EFL1"
 * "EFL2"
 
-* Helper functions
-    - get_season_link()
-    - get_match_links()
-* Scraping functions
-    - scrape_matches()
-    - scrape_match()
-
 ---
 
 # Helper functions
