@@ -10,31 +10,6 @@ Valid leagues are
 
 To see what columns titles/headers mean, please go to the appropriate table on FBRef and hover over the column of interest or click on "Glossary".
 
-* Helper functions
-    * [Get season link](#get_season_linkself-year-league)
-    * [Get match links](#get_match_linksself-year-league)
-* Match data
-    * Note: player match data is automatically scraped in the 2017/18 season and later. "Home Player Stats" and "Away Player Stats" columns are in the returned Pandas DataFrames.
-    * [Individual match](#scrape_matchlink-year-league)
-    * [Season of matches](#scrape_matchesyear-league-savefalse)
-* Scouting reports
-    * [Entire league of players](#scrape_complete_scouting_reportyear-league-goalkeepersfalse)
-    * [Single player](#complete_report_from_player_linkplayer_link)
-* Seasonal squad or player data
-    * [League table](#scrape_league_tableyear-league-normalizefalse)
-    * [Standard](#scrape_standardyear-league-normalizefalse-playerfalse)
-    * [GK](#scrape_gkyear-league-normalizefalse-playerfalse)
-    * [Advanced GK](#scrape_adv_gkyear-league-normalizefalse-playerfalse)
-    * [Shooting](#scrape_shootingyear-league-normalizefalse-playerfalse)
-    * [Passing](#scrape_passingyear-league-normalizefalse-playerfalse)
-    * [Passing types](#scrape_passing_typesyear-normalizefalse-playerfalse)
-    * [Goal and shot creation](#scrape_goal_shot_creationyear-league-normalizefalse-playerfalse)
-    * [Defensive](#scrape_defensiveyear-league-normalizefalse-playerfalse)
-    * [Possession](#scrape_possessionyear-league-normalizefalse-playerfalse)
-    * [Playing time](#scrape_playing_timeyear-league-normalizefalse-playerfalse)
-    * [Misc](#scrape_miscyear-league-normalizefalse-playerfalse)
-    * [All tables above](#scrape_seasonyear-league-normalizefalse-playerfalse)
-
 ---
 
 # Import
