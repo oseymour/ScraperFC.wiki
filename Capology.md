@@ -24,7 +24,7 @@ salaries = scraper.scrape_salaries(year=2022, league="EPL", currency="usd")
 scraper.close()
 ```
 
-## scrape_matches(year, league, currency)
+## scrape_salaries(year, league, currency)
 * Inputs
     - ```year```: an integer, the calendar year the season ends in (e.g. 2021 for the 2020/21 season)
     - ```league```: a string, valid options are listed at the top of this page
