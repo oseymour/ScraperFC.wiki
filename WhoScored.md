@@ -6,6 +6,7 @@ Valid leagues are
 * "Serie A"
 * "Bundesliga"
 * "Ligue 1"
+* "Argentina Liga Profesional"
 * "EFL Champpionship"
 * "EFL1"
 * "EFL2"
