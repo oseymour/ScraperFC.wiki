@@ -1,4 +1,11 @@
-Team match data, league tables, shot data, and various other team data from the EPL, La Liga, Bundesliga, Serie A, and Ligue 1 can be scraped from Understat at this time.
+Team match data, league tables, shot data, and various other team data.
+
+Valid leagues are
+* "EPL"
+* "La Liga"
+* "Bundesliga"
+* "Serie A"
+* "Ligue 1"
 
 ---
 
