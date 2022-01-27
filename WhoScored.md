@@ -1,15 +1,30 @@
 This module scrapes Opta match data from WhoScored. 
 
-Valid leagues are 
-* "EPL"
-* "La Liga"
-* "Serie A"
-* "Bundesliga"
-* "Ligue 1"
-* "Argentina Liga Profesional"
-* "EFL Champpionship"
-* "EFL1"
-* "EFL2"
+Valid leagues are:
+* Champions League
+* Europa League
+* EPL
+* EFL Championship
+* EFL1
+* EFL2
+* FA Cup
+* League Cup
+* La Liga
+* Bundesliga
+* Bundesliga II
+* Serie A
+* Ligue 1
+* Liga Nos
+* Eredivisie
+* Russian Premier League
+* Super Lig
+* Jupiler Pro League
+* Argentina Liga Profesional
+* Brasileirao
+* MLS
+* World Cup
+* European Championship
+* AFCON
 
 ---
 
