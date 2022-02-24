@@ -28,12 +28,12 @@ Valid leagues are:
 
 ---
 
-## Import
+# Import
 ```
 import ScraperFC as sfc
 scraper = sfc.WhoScored()
 # scrape data
-scraper.close()
+scraper.close() # close selenium webdriver
 ```
 
 ---
