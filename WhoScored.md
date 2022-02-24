@@ -49,7 +49,7 @@ Valid leagues are:
     - ```match-data```: A single dictionary of match data, the output from ```scrape_match```
 * Outputs
     - returns a pandas dataframe where each row is a single event from the given match data dictionary
-* _*NOTE*_: this function does not contain "self" as an argument. This means that a WhoScored object is not required to call this function. To call this function it is recommended to:
+* **NOTE**: this function does not contain "self" as an argument. This means that a WhoScored object is not required to call this function. To call this function it is recommended to:
 ```
 import ScraperFC as sfc
 df = sfc.WhoScored.tabularize_match_data_events(match_data)
