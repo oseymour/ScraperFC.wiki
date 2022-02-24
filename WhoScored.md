@@ -28,6 +28,16 @@ Valid leagues are:
 
 ---
 
+## Import
+```
+import ScraperFC as sfc
+scraper = sfc.WhoScored()
+# scrape data
+scraper.close()
+```
+
+---
+
 # Helper functions
 
 ## get_season_link(year, league)
