@@ -44,6 +44,12 @@ Valid leagues are:
 * Outputs
     - list of all the WhoScored match links from the chosen league and season
 
+## tabularize_match_data_events(match_data)
+* Inputs
+    - ```match-data```: A single dictionary of match data, the output from ```scrape_match```
+* Outputs
+    - returns a pandas dataframe where each row is a single event from the given match data dictionary
+
 ---
 
 # Scraping functions
