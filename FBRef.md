@@ -205,4 +205,4 @@ scraper.close() # close Selenium webdriver
     * ```normalize```: Boolean option to normalize the table to per 90. Default value is false.
     * ```player```: Boolean option to scrape player data instead of squad data. Default value is false.
 * Outputs
-    * A dict, containing the outputs of the above functions for scraping seasonal data.
+    * A dict, containing the outputs of many of the above functions for scraping seasonal data.
