@@ -33,7 +33,7 @@ scraper.close() # close Selenium webdriver
 
 # Functions
 
-## get_club_links(self, league, year)
+## ```get_club_links(self, league, year)```
 * Inputs
     * ```league```: The league the match was a part of. The supported leagues are listed at the top of the page.
     * ```year```: The calendar year the season ended in. E.g. for the 2019/2020 season, enter 2020 (type int, not string).
