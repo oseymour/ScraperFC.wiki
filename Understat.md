@@ -19,21 +19,21 @@ scraper.close() # close Selenium webdriver
 
 ---
 
-## get_season_link(self, year, league)
+## get_season_link(year, league)
 * Inputs
     * ```year```: The calendar year the season ended in. E.g. for the 2019/2020 season, enter 2020 (type int, not string).
     * ```league```: The supported leagues are "EPL", "La Liga", "Bundesliga", "Serie A", and "Ligue 1".
 * Outputs
     * A string of the URL to the chosen season and league on FBRef.
 
-## get_match_links(self, year, league)
+## get_match_links(year, league)
 * Inputs
     * ```year```: The calendar year the season ended in. E.g. for the 2019/2020 season, enter 2020 (type int, not string).
     * ```league```: The supported leagues are "EPL", "La Liga", "Bundesliga", "Serie A", and "Ligue 1".
 * Outputs
     * A list of links to the match reports of the chosen season and league on FBRef.
 
-## get_team_links(self, year, league)
+## get_team_links(year, league)
 * Inputs
     * ```year```: The calendar year the season ended in. E.g. for the 2019/2020 season, enter 2020 (type int, not string).
     * ```league```: The supported leagues are "EPL", "La Liga", "Bundesliga", "Serie A", and "Ligue 1".
