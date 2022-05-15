@@ -30,11 +30,27 @@ FotMob only contains matches from the current season of any given competition, s
 # Import
 ```
 import ScraperFC as sfc
-scraper = sfc.FBRef()
+scraper = sfc.FotMob()
 # scrape data
 scraper.close() # close Selenium webdriver
 ```
 
 # Helper Functions
 
+## ```get_match_links(league)```
+* Inputs:
+    * ```league```: string of the league to be scraped. See the list above for available leagues.
+* Outputs a set of the the links to the completed matches for the chosen league
+
 # Scraping Functions
+
+## ```scrape_shots(match_link)```
+* Inputs
+    * ```match_link```: a string, the FotMob URL of the match to be scraped
+* Outputs a pandas dataframe with a row for each shot, sorted by the minute of the shot
+
+## ```scrape_matches(league, scrape_shots=False)```
+* Inputs
+    * ```league```: string of the league to be scraped. See the list above for available leagues.
+    * ```scrape_shots```: boolean, if True, a column will be added to the output dataframe containing dataframes of shots
+* Outputs a pandas dataframe with a row for each completed match of the chosen league
