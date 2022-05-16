@@ -21,9 +21,6 @@ Data can be scraped from the following sources:
     * Season tables
 * [FiveThirtyEight](https://projects.fivethirtyeight.com/soccer-predictions/)
     * Match data
-* [WhoScored](https://www.whoscored.com/)
-    * Opta match data
-    * Opta event data
 
 ---
 
